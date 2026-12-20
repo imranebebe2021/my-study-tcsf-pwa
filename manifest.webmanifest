@@ -1,0 +1,10 @@
+{
+  "name": "MY STUDY – TCSF",
+  "short_name": "MY STUDY",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#17345c",
+  "description": "Espace scolaire personnel pour le Tronc Commun Sciences au Maroc",
+  "icons": []
+}
